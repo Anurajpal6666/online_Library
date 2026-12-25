@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# root raw PDFs (optimized copies live in public/books/)
+/*.pdf
